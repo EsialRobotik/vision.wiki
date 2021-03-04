@@ -5,3 +5,4 @@ Welcome to the vision wiki!
 * Faire un utilitaire pour mettre à jour visuellement les données dans la conf. 
 * detection tag aruco pour avoir un repaire
 * determiner l'"aire" d'un gobelet en fonction de sa position dans l'image 
+* faire 2 threads, un qui capture les images en permanence, l'autre qui applique les traitements sur la dernière image dispo
